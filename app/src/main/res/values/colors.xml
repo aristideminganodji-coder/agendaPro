@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--  Fonts  -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="pill_inactive">#ECECF2</color>
+
+    <!--  Accents  -->
+    <color name="primary">#D8C7FF</color>
+    <color name="primary_soft">#E9DDFE</color>
+    <color name="primary_text">#6C5CE7</color>
+
+    <!--  Textes  -->
+    <color name="text_primary">#1A1D26</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!--  State  -->
+    <color name="error">#D32F2F</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="star_active">#1A1D26</color>
+    <color name="star_inactive">#9CA3AF</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
