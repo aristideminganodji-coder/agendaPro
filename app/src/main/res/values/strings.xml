@@ -7,7 +7,7 @@
     <string name="nav_important">Important</string>
 
     <!-- Title -->
-    <string name="title_all_events">Tous les evenements</string>
+    <string name="title_all_events">Tous les événements</string>
     <string name="title_calendar">Calendrier</string>
     <string name="title_important">Important</string>
     <string name="title_remiders">Rappels</string>
@@ -29,4 +29,8 @@
     <string name="empty_events_subtitle">Appuyer le bouton + pour ajouter votre premiere tache.</string>
     <string name="delete_dialog_title">Supprimer cet evenement ?</string>
     <string name="delete_dialog_irreversible">Cette action est irreversible</string>
+    <string name="default_title">Reunion en equipe</string>
+    <string name="default_subtitle">09:00 ･ Salle B</string>
+    <string name="default_empty_text">Aucun événement prévu.</string>
+    <string name="default_add_event_text">Appuyez sur + pour ajouter votre première tâche.</string>
 </resources>

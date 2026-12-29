@@ -1,0 +1,8 @@
+com.example.agendapro.app-pngs-0 /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/build/generated/res/pngs/debug
+com.example.agendapro.app-updated_navigation_xml-1 /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/build/generated/updated_navigation_xml/debug
+com.example.agendapro.app-packageDebugResources-2 /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.agendapro.app-packageDebugResources-3 /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.agendapro.app-debug-4 /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.agendapro.app-debug-5 /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/debug/res
+com.example.agendapro.app-main-6 /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/res
+gradleHome-0 /home/minganodjibertrand/.gradle

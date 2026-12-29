@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="background">#FAFAFA</color>
+    <color name="black">#000000</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="error">#D32F2F</color>
+    <color name="pill_inactive">#ECECF2</color>
+    <color name="primary">#D8C7FF</color>
+    <color name="primary_soft">#E9DDFE</color>
+    <color name="primary_text">#6C5CE7</color>
+    <color name="star_active">#1A1D26</color>
+    <color name="star_inactive">#9CA3AF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_primary">#1A1D26</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="fab_radius">16dp</dimen>
+    <dimen name="pill_radius">28dp</dimen>
+    <dimen name="screen_margin">16dp</dimen>
+    <dimen name="space_l">24dp</dimen>
+    <dimen name="space_m">16dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <string name="action_add">Ajouter un evenement</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_create">Creer l\'evenement</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_save_changes">Enregistrer les modifications</string>
+    <string name="action_today">Aujourd\'hui</string>
+    <string name="action_tomorrow">Demain</string>
+    <string name="action_update">Mettre a jour</string>
+    <string name="app_name">AgendaPro</string>
+    <string name="default_add_event_text">Appuyez sur + pour ajouter votre première tâche.</string>
+    <string name="default_empty_text">Aucun événement prévu.</string>
+    <string name="default_subtitle">09:00 ･ Salle B</string>
+    <string name="default_title">Reunion en equipe</string>
+    <string name="delete_dialog_irreversible">Cette action est irreversible</string>
+    <string name="delete_dialog_title">Supprimer cet evenement ?</string>
+    <string name="empty_events_subtitle">Appuyer le bouton + pour ajouter votre premiere tache.</string>
+    <string name="empty_events_title">Aucun evenement prevu.</string>
+    <string name="error_title_required">Le titre est obligatoire</string>
+    <string name="nav_all">Tous</string>
+    <string name="nav_calender">calendrier</string>
+    <string name="nav_important">Important</string>
+    <string name="title_all_events">Tous les événements</string>
+    <string name="title_calendar">Calendrier</string>
+    <string name="title_important">Important</string>
+    <string name="title_remiders">Rappels</string>
+    <style name="Base.Theme.AgendaPro" parent="Theme.Material3.Light.NoActionBar">
+    <item name="colorPrimary">@color/primary</item>
+    <item name="colorOnPrimary">@color/text_primary</item>
+    <item name="colorSurface">@color/surface</item>
+    <item name="colorOnSurface">@color/text_primary</item>
+    <item name="android:colorBackground">@color/background</item>
+    <item name="android:statusBarColor">@color/background</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:navigationBarColor">@color/background</item>
+    <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+  </style>
+    <style name="Theme.AgendaPro" parent="Base.Theme.AgendaPro"/>
+    <style name="Widget.AgendaPro.ButtonDisabled" parent="Widget.Material3.Button">
+    <item name="backgroundTint">@color/pill_inactive</item>
+    <item name="android:textColor">@color/text_hint</item>
+    <item name="cornerRadius">24dp</item>
+    <item name="android:textAllCaps">false</item>
+  </style>
+    <style name="Widget.AgendaPro.ButtonPrimary" parent="Widget.Material3.Button">
+    <item name="backgroundTint">@color/primary</item>
+    <item name="android:textColor">@color/text_primary</item>
+    <item name="cornerRadius">24dp</item>
+    <item name="android:textAllCaps">false</item>
+  </style>
+</resources>

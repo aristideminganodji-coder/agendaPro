@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.agendapro.app-mergeDebugResources-44:/layout/activity_main.xml",
+        "source": "com.example.agendapro.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.agendapro.app-mergeDebugResources-44:/layout/fragment_event_list.xml",
+        "source": "com.example.agendapro.app-main-47:/layout/fragment_event_list.xml"
+    },
+    {
+        "merged": "com.example.agendapro.app-mergeDebugResources-44:/layout/item_event.xml",
+        "source": "com.example.agendapro.app-main-47:/layout/item_event.xml"
+    }
+]
