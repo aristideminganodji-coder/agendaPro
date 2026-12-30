@@ -68,8 +68,11 @@ int mipmap ic_image_etat_foreground 0x0
 int mipmap ic_image_etat_vide 0x0
 int mipmap ic_launcher 0x0
 int mipmap ic_launcher_round 0x0
+int string about_message 0x0
+int string about_title 0x0
 int string action_add 0x0
 int string action_cancel 0x0
+int string action_close 0x0
 int string action_create 0x0
 int string action_delete 0x0
 int string action_save 0x0
@@ -78,6 +81,9 @@ int string action_today 0x0
 int string action_tomorrow 0x0
 int string action_update 0x0
 int string app_name 0x0
+int string cd_calendar 0x0
+int string cd_more 0x0
+int string cd_search 0x0
 int string default_add_event_text 0x0
 int string default_empty_text 0x0
 int string default_subtitle 0x0
@@ -87,6 +93,7 @@ int string delete_dialog_title 0x0
 int string empty_events_subtitle 0x0
 int string empty_events_title 0x0
 int string error_title_required 0x0
+int string menu_about 0x0
 int string nav_all 0x0
 int string nav_calender 0x0
 int string nav_important 0x0

@@ -3,7 +3,7 @@ package com.example.agendapro.ui.main;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.ImageButton;
-import android.widget.PopupMenu;
+import androidx.appcompat.widget.PopupMenu;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -37,7 +37,7 @@ public class MainActivity extends AppCompatActivity {
        buttonMore.setOnClickListener(this::showMoreMenu);
    }
 
-   private void showMoreMenu(android.view.View anchor) {
+   private void showMoreMenu(View anchor) {
        PopupMenu popup = new PopupMenu(this, anchor);
        popup.getMenu().add("À propos");
        popup.setOnMenuItemClickListener(item ->{

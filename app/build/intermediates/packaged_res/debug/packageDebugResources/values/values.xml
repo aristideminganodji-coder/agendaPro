@@ -33,8 +33,11 @@
     <dimen name="space_m">16dp</dimen>
     <dimen name="space_s">8dp</dimen>
     <dimen name="space_xs">4dp</dimen>
+    <string name="about_message">Application de gestion d\'événements et d\'agenda personnel.</string>
+    <string name="about_title">AgendaPro</string>
     <string name="action_add">Ajouter un evenement</string>
     <string name="action_cancel">Annuler</string>
+    <string name="action_close">Fermer</string>
     <string name="action_create">Creer l\'evenement</string>
     <string name="action_delete">Supprimer</string>
     <string name="action_save">Enregistrer</string>
@@ -43,6 +46,9 @@
     <string name="action_tomorrow">Demain</string>
     <string name="action_update">Mettre a jour</string>
     <string name="app_name">AgendaPro</string>
+    <string name="cd_calendar">Calendrier</string>
+    <string name="cd_more">Plus d\'options</string>
+    <string name="cd_search">Rechercher</string>
     <string name="default_add_event_text">Appuyez sur + pour ajouter votre première tâche.</string>
     <string name="default_empty_text">Aucun événement prévu.</string>
     <string name="default_subtitle">09:00 ･ Salle B</string>
@@ -52,6 +58,7 @@
     <string name="empty_events_subtitle">Appuyer le bouton + pour ajouter votre premiere tache.</string>
     <string name="empty_events_title">Aucun evenement prevu.</string>
     <string name="error_title_required">Le titre est obligatoire</string>
+    <string name="menu_about">À propos</string>
     <string name="nav_all">Tous</string>
     <string name="nav_calender">calendrier</string>
     <string name="nav_important">Important</string>

@@ -70,8 +70,11 @@ mipmap ic_image_etat_foreground
 mipmap ic_image_etat_vide
 mipmap ic_launcher
 mipmap ic_launcher_round
+string about_message
+string about_title
 string action_add
 string action_cancel
+string action_close
 string action_create
 string action_delete
 string action_save
@@ -80,6 +83,9 @@ string action_today
 string action_tomorrow
 string action_update
 string app_name
+string cd_calendar
+string cd_more
+string cd_search
 string default_add_event_text
 string default_empty_text
 string default_subtitle
@@ -89,6 +95,7 @@ string delete_dialog_title
 string empty_events_subtitle
 string empty_events_title
 string error_title_required
+string menu_about
 string nav_all
 string nav_calender
 string nav_important

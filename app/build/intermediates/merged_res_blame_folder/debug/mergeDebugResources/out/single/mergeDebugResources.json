@@ -92,10 +92,6 @@
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/drawable/ic_hamburger_menu_dots.xml"
     },
     {
-        "merged": "com.example.agendapro.app-debug-45:/layout_activity_main.xml.flat",
-        "source": "com.example.agendapro.app-main-47:/layout/activity_main.xml"
-    },
-    {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/layout_activity_main.xml.flat",
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/activity_main.xml"
     },
@@ -198,6 +194,10 @@
     {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/menu_bottom_nav_menu.xml.flat",
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.agendapro.app-debug-45:/layout_fragment_event_list.xml.flat",
+        "source": "com.example.agendapro.app-main-47:/layout/fragment_event_list.xml"
     },
     {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/drawable_ic_search.xml.flat",

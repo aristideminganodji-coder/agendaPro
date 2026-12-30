@@ -45,6 +45,7 @@
         android:layout_height="24dp"
         android:src="@drawable/ic_nav_star"
         android:background="@android:color/transparent"
-        android:layout_gravity="center_vertical"/>
+        android:layout_gravity="center_vertical"
+        app:tint="@color/star_inactive"/>
 
 </LinearLayout>
