@@ -1,19 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <color name="background">#FAFAFA</color>
+    <color name="background">#161622</color>
     <color name="black">#000000</color>
-    <color name="divider">#E5E7EB</color>
-    <color name="error">#D32F2F</color>
-    <color name="pill_inactive">#ECECF2</color>
-    <color name="primary">#D8C7FF</color>
-    <color name="primary_soft">#E9DDFE</color>
-    <color name="primary_text">#6C5CE7</color>
-    <color name="star_active">#1A1D26</color>
-    <color name="star_inactive">#9CA3AF</color>
-    <color name="surface">#FFFFFF</color>
-    <color name="text_hint">#9CA3AF</color>
-    <color name="text_primary">#1A1D26</color>
-    <color name="text_secondary">#6B7280</color>
+    <color name="button_disabled_bg">#2C2C36</color>
+    <color name="button_disabled_text">#6B6B80</color>
+    <color name="divider">#2E2E42</color>
+    <color name="error">#FF4D4F</color>
+    <color name="event_blue">#64B5F6</color>
+    <color name="event_cyan">#4DD0E1</color>
+    <color name="event_green">#81C995</color>
+    <color name="event_orange">#FFB74D</color>
+    <color name="event_pink">#F06292</color>
+    <color name="event_purple">#B388FF</color>
+    <color name="pill_inactive">#2C2C3E</color>
+    <color name="primary">#F5386B</color>
+    <color name="primary_soft">#A8C7FA</color>
+    <color name="primary_text">#FFFFFF</color>
+    <color name="sheet_background">#1C1C2A</color>
+    <color name="star_active">#FFB74D</color>
+    <color name="star_inactive">#9A9AB0</color>
+    <color name="surface">#222235</color>
+    <color name="surface_variant">#2C2C3E</color>
+    <color name="text_hint">#6B6B80</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9A9AB0</color>
     <color name="white">#FFFFFF</color>
     <dimen name="card_radius">20dp</dimen>
     <dimen name="fab_radius">16dp</dimen>
@@ -49,28 +59,33 @@
     <string name="title_calendar">Calendrier</string>
     <string name="title_important">Important</string>
     <string name="title_remiders">Rappels</string>
-    <style name="Base.Theme.AgendaPro" parent="Theme.Material3.Light.NoActionBar">
+    <style name="Base.Theme.AgendaPro" parent="Theme.Material3.Dark.NoActionBar">
     <item name="colorPrimary">@color/primary</item>
-    <item name="colorOnPrimary">@color/text_primary</item>
+    <item name="colorOnPrimary">@color/white</item>
+    <item name="colorSecondary">@color/primary_soft</item>
     <item name="colorSurface">@color/surface</item>
     <item name="colorOnSurface">@color/text_primary</item>
     <item name="android:colorBackground">@color/background</item>
+    <item name="android:textColorPrimary">@color/text_primary</item>
+    <item name="android:textColorSecondary">@color/text_secondary</item>
+
+    
     <item name="android:statusBarColor">@color/background</item>
-    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:windowLightStatusBar">false</item>
     <item name="android:navigationBarColor">@color/background</item>
-    <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
     <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
   </style>
     <style name="Theme.AgendaPro" parent="Base.Theme.AgendaPro"/>
     <style name="Widget.AgendaPro.ButtonDisabled" parent="Widget.Material3.Button">
-    <item name="backgroundTint">@color/pill_inactive</item>
-    <item name="android:textColor">@color/text_hint</item>
+    <item name="backgroundTint">@color/button_disabled_bg</item>
+    <item name="android:textColor">@color/button_disabled_text</item>
     <item name="cornerRadius">24dp</item>
     <item name="android:textAllCaps">false</item>
   </style>
     <style name="Widget.AgendaPro.ButtonPrimary" parent="Widget.Material3.Button">
     <item name="backgroundTint">@color/primary</item>
-    <item name="android:textColor">@color/text_primary</item>
+    <item name="android:textColor">@color/white</item>
     <item name="cornerRadius">24dp</item>
     <item name="android:textAllCaps">false</item>
   </style>

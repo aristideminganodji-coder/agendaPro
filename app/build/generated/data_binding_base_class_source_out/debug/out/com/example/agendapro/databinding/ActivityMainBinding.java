@@ -4,14 +4,15 @@ package com.example.agendapro.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageButton;
 import android.widget.LinearLayout;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.FragmentContainerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.example.agendapro.R;
-import com.google.android.material.bottomnavigation.BottomNavigationView;
 import java.lang.NullPointerException;
 import java.lang.Override;
 import java.lang.String;
@@ -21,16 +22,34 @@ public final class ActivityMainBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
-  public final BottomNavigationView bottomNav;
+  public final ImageButton buttonCalendar;
+
+  @NonNull
+  public final ImageButton buttonMore;
+
+  @NonNull
+  public final ImageButton buttonSearch;
 
   @NonNull
   public final FragmentContainerView fragmentContainer;
 
-  private ActivityMainBinding(@NonNull LinearLayout rootView,
-      @NonNull BottomNavigationView bottomNav, @NonNull FragmentContainerView fragmentContainer) {
+  @NonNull
+  public final TextView textAppName;
+
+  @NonNull
+  public final LinearLayout topBar;
+
+  private ActivityMainBinding(@NonNull LinearLayout rootView, @NonNull ImageButton buttonCalendar,
+      @NonNull ImageButton buttonMore, @NonNull ImageButton buttonSearch,
+      @NonNull FragmentContainerView fragmentContainer, @NonNull TextView textAppName,
+      @NonNull LinearLayout topBar) {
     this.rootView = rootView;
-    this.bottomNav = bottomNav;
+    this.buttonCalendar = buttonCalendar;
+    this.buttonMore = buttonMore;
+    this.buttonSearch = buttonSearch;
     this.fragmentContainer = fragmentContainer;
+    this.textAppName = textAppName;
+    this.topBar = topBar;
   }
 
   @Override
@@ -60,9 +79,21 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.bottomNav;
-      BottomNavigationView bottomNav = ViewBindings.findChildViewById(rootView, id);
-      if (bottomNav == null) {
+      id = R.id.buttonCalendar;
+      ImageButton buttonCalendar = ViewBindings.findChildViewById(rootView, id);
+      if (buttonCalendar == null) {
+        break missingId;
+      }
+
+      id = R.id.buttonMore;
+      ImageButton buttonMore = ViewBindings.findChildViewById(rootView, id);
+      if (buttonMore == null) {
+        break missingId;
+      }
+
+      id = R.id.buttonSearch;
+      ImageButton buttonSearch = ViewBindings.findChildViewById(rootView, id);
+      if (buttonSearch == null) {
         break missingId;
       }
 
@@ -72,7 +103,20 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityMainBinding((LinearLayout) rootView, bottomNav, fragmentContainer);
+      id = R.id.textAppName;
+      TextView textAppName = ViewBindings.findChildViewById(rootView, id);
+      if (textAppName == null) {
+        break missingId;
+      }
+
+      id = R.id.topBar;
+      LinearLayout topBar = ViewBindings.findChildViewById(rootView, id);
+      if (topBar == null) {
+        break missingId;
+      }
+
+      return new ActivityMainBinding((LinearLayout) rootView, buttonCalendar, buttonMore,
+          buttonSearch, fragmentContainer, textAppName, topBar);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));
