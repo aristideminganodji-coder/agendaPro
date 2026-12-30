@@ -12,7 +12,7 @@ public class SampleEvent {
         events.add(new Event(
                 1,
                 "Réunion équipe",
-                "2026-02-18",
+                "2027-02-18",
                 "09:00",
                 "10:30",
                 "Salle B",
@@ -25,7 +25,7 @@ public class SampleEvent {
         events.add(new Event(
                2,
                "Déjeuner avec Sarah",
-                "2026-02-19",
+                "2027-02-19",
                 "12:30",
                 "14:00",
                 "le jardin",

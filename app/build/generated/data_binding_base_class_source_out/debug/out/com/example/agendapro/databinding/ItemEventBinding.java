@@ -4,8 +4,7 @@ package com.example.agendapro.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.CheckBox;
-import android.widget.ImageView;
+import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
@@ -22,10 +21,10 @@ public final class ItemEventBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
-  public final ImageView buttonStar;
+  public final ImageButton buttonStar;
 
   @NonNull
-  public final CheckBox checkDone;
+  public final View eventSideBar;
 
   @NonNull
   public final TextView textSubTitle;
@@ -33,11 +32,11 @@ public final class ItemEventBinding implements ViewBinding {
   @NonNull
   public final TextView textTitle;
 
-  private ItemEventBinding(@NonNull LinearLayout rootView, @NonNull ImageView buttonStar,
-      @NonNull CheckBox checkDone, @NonNull TextView textSubTitle, @NonNull TextView textTitle) {
+  private ItemEventBinding(@NonNull LinearLayout rootView, @NonNull ImageButton buttonStar,
+      @NonNull View eventSideBar, @NonNull TextView textSubTitle, @NonNull TextView textTitle) {
     this.rootView = rootView;
     this.buttonStar = buttonStar;
-    this.checkDone = checkDone;
+    this.eventSideBar = eventSideBar;
     this.textSubTitle = textSubTitle;
     this.textTitle = textTitle;
   }
@@ -70,14 +69,14 @@ public final class ItemEventBinding implements ViewBinding {
     int id;
     missingId: {
       id = R.id.buttonStar;
-      ImageView buttonStar = ViewBindings.findChildViewById(rootView, id);
+      ImageButton buttonStar = ViewBindings.findChildViewById(rootView, id);
       if (buttonStar == null) {
         break missingId;
       }
 
-      id = R.id.checkDone;
-      CheckBox checkDone = ViewBindings.findChildViewById(rootView, id);
-      if (checkDone == null) {
+      id = R.id.event_side_bar;
+      View eventSideBar = ViewBindings.findChildViewById(rootView, id);
+      if (eventSideBar == null) {
         break missingId;
       }
 
@@ -93,7 +92,7 @@ public final class ItemEventBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemEventBinding((LinearLayout) rootView, buttonStar, checkDone, textSubTitle,
+      return new ItemEventBinding((LinearLayout) rootView, buttonStar, eventSideBar, textSubTitle,
           textTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);

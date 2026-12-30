@@ -32,6 +32,9 @@ int dimen space_l 0x0
 int dimen space_m 0x0
 int dimen space_s 0x0
 int dimen space_xs 0x0
+int drawable bg_day_pill 0x0
+int drawable bg_event_card 0x0
+int drawable bg_event_side_bar 0x0
 int drawable ic_image_state_empty 0x0
 int drawable ic_launcher_background 0x0
 int drawable ic_launcher_foreground 0x0
@@ -43,12 +46,11 @@ int drawable ic_nav_star 0x0
 int drawable ic_search 0x0
 int drawable ic_star_fill 0x0
 int id buttonCalendar 0x0
-int id buttonMenu 0x0
 int id buttonMore 0x0
 int id buttonSearch 0x0
 int id buttonStar 0x0
-int id checkDone 0x0
 int id emptyState 0x0
+int id event_side_bar 0x0
 int id fabAdd 0x0
 int id fragmentContainer 0x0
 int id nav_all 0x0
@@ -58,8 +60,10 @@ int id recyclerEvents 0x0
 int id textAppName 0x0
 int id textSubTitle 0x0
 int id textTitle 0x0
-int id titleAllEvents 0x0
 int id topBar 0x0
+int id tvEventCount 0x0
+int id tvMonthYear 0x0
+int id tvTodayTitle 0x0
 int layout activity_main 0x0
 int layout fragment_event_list 0x0
 int layout item_event 0x0
@@ -94,6 +98,7 @@ int string empty_events_subtitle 0x0
 int string empty_events_title 0x0
 int string error_title_required 0x0
 int string menu_about 0x0
+int string month_title 0x0
 int string nav_all 0x0
 int string nav_calender 0x0
 int string nav_important 0x0

@@ -23,7 +23,6 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.EventViewHol
     public interface OnEventActionListener {
         void onEventClick(Event event);
         void onStartClick(Event event);
-        void onDoneClick(Event event, boolean isChecked);
     }
 
     public EventAdapter(List<Event> events, OnEventActionListener listener){
@@ -34,14 +33,15 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.EventViewHol
     public static class EventViewHolder extends RecyclerView.ViewHolder {
         TextView textTitle;
         TextView textSubTitle;
-        CheckBox checkDone;
         ImageView buttonStar;
+
+        View eventSideBar;
 
         public EventViewHolder(@NonNull View itemView){
             super(itemView);
             textTitle = itemView.findViewById(R.id.textTitle);
             textSubTitle = itemView.findViewById(R.id.textSubTitle);
-            checkDone = itemView.findViewById(R.id.checkDone);
+            eventSideBar = itemView.findViewById(R.id.event_side_bar);
             buttonStar = itemView.findViewById(R.id.buttonStar);
         }
     }
@@ -69,10 +69,13 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.EventViewHol
         // 2. Sous-titre (heure - lieu ou pas d'heure defini)
         String subTitle;
         if (event.startTime == null || event.startTime.isEmpty()){
-            subTitle = "Pas d'heure definie";
+            subTitle = "Pas d'heure définie";
         }else {
             subTitle = event.startTime;
-            if (event.location != null && !event.location.isEmpty()){
+            if (event.endTime != null && !event.endTime.isEmpty()) {
+                subTitle += " ･ " + event.endTime;
+            }
+            if (event.location != null && !event.location.isEmpty()) {
                 subTitle += " ･ " + event.location;
             }
         }
@@ -83,7 +86,7 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.EventViewHol
         boolean isPast = event.date != null && event.date.compareTo(today)<0;
 
         if (isPast){
-            subTitle += " ･ Passe";
+            subTitle += " ･ Passé";
             holder.textSubTitle.setTextColor(
                     holder.itemView.getContext().getColor(R.color.error));
         }else {
@@ -95,18 +98,25 @@ public class EventAdapter extends RecyclerView.Adapter<EventAdapter.EventViewHol
         // 4. Etoile
         if (event.isImportant){
             holder.buttonStar.setImageResource(R.drawable.ic_star_fill);
+            holder.buttonStar.setColorFilter(holder.itemView.getContext().getColor(R.color.event_orange));
         }else {
             holder.buttonStar.setImageResource(R.drawable.ic_nav_star);
+            holder.buttonStar.setColorFilter(holder.itemView.getContext().getColor(R.color.text_secondary));
         }
 
-        // 5. CheckBox : retirer l'ancien listener avant setChecked
-        holder.checkDone.setOnCheckedChangeListener(null);
-        holder.checkDone.setChecked(event.isDone);
-        holder.checkDone.setOnCheckedChangeListener((buttonView , isChecked) -> {
-            if (listener != null){
-                listener.onDoneClick(event, isChecked);
-            }
-        });
+        // 5. Barre lateral d'un evenement
+        int[] barColors = {
+                R.color.event_orange,
+                R.color.event_blue,
+                R.color.event_pink,
+                R.color.event_cyan,
+                R.color.event_green,
+                R.color.event_purple
+        };
+        int barColorRes = event.isImportant
+                ? R.color.event_orange
+                : barColors[position % barColors.length];
+        holder.eventSideBar.setBackgroundColor(holder.itemView.getContext().getColor(barColorRes));
 
         // 6. Clics ligne et etoile
         holder.itemView.setOnClickListener(v -> {

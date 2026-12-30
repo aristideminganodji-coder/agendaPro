@@ -33,6 +33,9 @@ dimen space_l
 dimen space_m
 dimen space_s
 dimen space_xs
+drawable bg_day_pill
+drawable bg_event_card
+drawable bg_event_side_bar
 drawable ic_image_state_empty
 drawable ic_launcher_background
 drawable ic_launcher_foreground
@@ -44,12 +47,11 @@ drawable ic_nav_star
 drawable ic_search
 drawable ic_star_fill
 id buttonCalendar
-id buttonMenu
 id buttonMore
 id buttonSearch
 id buttonStar
-id checkDone
 id emptyState
+id event_side_bar
 id fabAdd
 id fragmentContainer
 id nav_all
@@ -59,8 +61,10 @@ id recyclerEvents
 id textAppName
 id textSubTitle
 id textTitle
-id titleAllEvents
 id topBar
+id tvEventCount
+id tvMonthYear
+id tvTodayTitle
 layout activity_main
 layout fragment_event_list
 layout item_event
@@ -95,6 +99,7 @@ string empty_events_subtitle
 string empty_events_title
 string error_title_required
 string menu_about
+string month_title
 string nav_all
 string nav_calender
 string nav_important

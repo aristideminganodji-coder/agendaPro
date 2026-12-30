@@ -56,11 +56,6 @@ public class EventListFragment extends Fragment {
                 adapter.notifyDataSetChanged();
             }
 
-            @Override
-            public void onDoneClick(Event event, boolean isChecked){
-                event.isDone = isChecked;
-                adapter.notifyDataSetChanged();
-            }
         });
 
         recyclerEvents.setAdapter(adapter);

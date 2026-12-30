@@ -44,12 +44,12 @@
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/mipmap-xhdpi/ic_image_etat.webp"
     },
     {
-        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/color_nav_item_color.xml.flat",
-        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/color/nav_item_color.xml"
-    },
-    {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/mipmap-xxxhdpi_ic_image_etat_foreground.webp.flat",
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/mipmap-xxxhdpi/ic_image_etat_foreground.webp"
+    },
+    {
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/color_nav_item_color.xml.flat",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/color/nav_item_color.xml"
     },
     {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/drawable_ic_image_state_empty.png.flat",
@@ -108,6 +108,10 @@
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/mipmap-hdpi/ic_launcher_round.webp"
     },
     {
+        "merged": "com.example.agendapro.app-debug-45:/drawable_bg_event_side_bar.xml.flat",
+        "source": "com.example.agendapro.app-main-47:/drawable/bg_event_side_bar.xml"
+    },
+    {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/mipmap-xxhdpi_ic_launcher.webp.flat",
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/mipmap-xxhdpi/ic_launcher.webp"
     },
@@ -148,6 +152,10 @@
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/mipmap-mdpi/ic_image_etat.webp"
     },
     {
+        "merged": "com.example.agendapro.app-debug-45:/layout_item_event.xml.flat",
+        "source": "com.example.agendapro.app-main-47:/layout/item_event.xml"
+    },
+    {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/mipmap-mdpi_ic_image_etat_vide.webp.flat",
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/mipmap-mdpi/ic_image_etat_vide.webp"
     },
@@ -176,6 +184,10 @@
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/drawable/ic_launcher_background.xml"
     },
     {
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/drawable_bg_day_pill.xml.flat",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-46:/drawable/bg_day_pill.xml"
+    },
+    {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/mipmap-xxhdpi_ic_image_etat.webp.flat",
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/mipmap-xxhdpi/ic_image_etat.webp"
     },
@@ -196,12 +208,12 @@
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/menu/bottom_nav_menu.xml"
     },
     {
-        "merged": "com.example.agendapro.app-debug-45:/layout_fragment_event_list.xml.flat",
-        "source": "com.example.agendapro.app-main-47:/layout/fragment_event_list.xml"
-    },
-    {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/drawable_ic_search.xml.flat",
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.agendapro.app-debug-45:/drawable_bg_event_card.xml.flat",
+        "source": "com.example.agendapro.app-main-47:/drawable/bg_event_card.xml"
     },
     {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-debug-45:/mipmap-xhdpi_ic_image_etat_vide.webp.flat",

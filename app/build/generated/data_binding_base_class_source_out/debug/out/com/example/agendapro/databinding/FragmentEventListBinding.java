@@ -4,7 +4,7 @@ package com.example.agendapro.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ImageView;
+import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
@@ -20,10 +20,7 @@ import java.lang.String;
 
 public final class FragmentEventListBinding implements ViewBinding {
   @NonNull
-  private final LinearLayout rootView;
-
-  @NonNull
-  public final ImageView buttonMenu;
+  private final FrameLayout rootView;
 
   @NonNull
   public final LinearLayout emptyState;
@@ -35,22 +32,30 @@ public final class FragmentEventListBinding implements ViewBinding {
   public final RecyclerView recyclerEvents;
 
   @NonNull
-  public final TextView titleAllEvents;
+  public final TextView tvEventCount;
 
-  private FragmentEventListBinding(@NonNull LinearLayout rootView, @NonNull ImageView buttonMenu,
-      @NonNull LinearLayout emptyState, @NonNull FloatingActionButton fabAdd,
-      @NonNull RecyclerView recyclerEvents, @NonNull TextView titleAllEvents) {
+  @NonNull
+  public final TextView tvMonthYear;
+
+  @NonNull
+  public final TextView tvTodayTitle;
+
+  private FragmentEventListBinding(@NonNull FrameLayout rootView, @NonNull LinearLayout emptyState,
+      @NonNull FloatingActionButton fabAdd, @NonNull RecyclerView recyclerEvents,
+      @NonNull TextView tvEventCount, @NonNull TextView tvMonthYear,
+      @NonNull TextView tvTodayTitle) {
     this.rootView = rootView;
-    this.buttonMenu = buttonMenu;
     this.emptyState = emptyState;
     this.fabAdd = fabAdd;
     this.recyclerEvents = recyclerEvents;
-    this.titleAllEvents = titleAllEvents;
+    this.tvEventCount = tvEventCount;
+    this.tvMonthYear = tvMonthYear;
+    this.tvTodayTitle = tvTodayTitle;
   }
 
   @Override
   @NonNull
-  public LinearLayout getRoot() {
+  public FrameLayout getRoot() {
     return rootView;
   }
 
@@ -75,12 +80,6 @@ public final class FragmentEventListBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.buttonMenu;
-      ImageView buttonMenu = ViewBindings.findChildViewById(rootView, id);
-      if (buttonMenu == null) {
-        break missingId;
-      }
-
       id = R.id.emptyState;
       LinearLayout emptyState = ViewBindings.findChildViewById(rootView, id);
       if (emptyState == null) {
@@ -99,14 +98,26 @@ public final class FragmentEventListBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.titleAllEvents;
-      TextView titleAllEvents = ViewBindings.findChildViewById(rootView, id);
-      if (titleAllEvents == null) {
+      id = R.id.tvEventCount;
+      TextView tvEventCount = ViewBindings.findChildViewById(rootView, id);
+      if (tvEventCount == null) {
         break missingId;
       }
 
-      return new FragmentEventListBinding((LinearLayout) rootView, buttonMenu, emptyState, fabAdd,
-          recyclerEvents, titleAllEvents);
+      id = R.id.tvMonthYear;
+      TextView tvMonthYear = ViewBindings.findChildViewById(rootView, id);
+      if (tvMonthYear == null) {
+        break missingId;
+      }
+
+      id = R.id.tvTodayTitle;
+      TextView tvTodayTitle = ViewBindings.findChildViewById(rootView, id);
+      if (tvTodayTitle == null) {
+        break missingId;
+      }
+
+      return new FragmentEventListBinding((FrameLayout) rootView, emptyState, fabAdd,
+          recyclerEvents, tvEventCount, tvMonthYear, tvTodayTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -41,4 +41,5 @@
     <string name="about_title">AgendaPro</string>
     <string name="about_message">Application de gestion d\'événements et d\'agenda personnel.</string>
     <string name="action_close">Fermer</string>
+    <string name="month_title">DÉCEMBRE 2026</string>
 </resources>
