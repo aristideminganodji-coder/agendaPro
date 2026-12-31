@@ -1,8 +1,18 @@
 package com.example.agendapro.data.model;
 
+import androidx.annotation.NonNull;
+import androidx.room.Entity;
+import androidx.room.PrimaryKey;
+
+@Entity(tableName = "events")
 public class Event {
+    @PrimaryKey(autoGenerate = true)
     public int id;
-    public String title, date, startTime, endTime, location, description;
+    @NonNull
+    public String title;
+    @NonNull
+    public String date;
+    public String startTime, endTime, location, description;
     public boolean isImportant;
     public boolean isDone;
     public int reminderMinutes;

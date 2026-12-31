@@ -35,6 +35,7 @@ int dimen space_xs 0x0
 int drawable bg_day_pill 0x0
 int drawable bg_event_card 0x0
 int drawable bg_event_side_bar 0x0
+int drawable ic_dark_image_state_empty 0x0
 int drawable ic_image_state_empty 0x0
 int drawable ic_launcher_background 0x0
 int drawable ic_launcher_foreground 0x0

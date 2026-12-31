@@ -37,6 +37,7 @@ dimen space_xs
 drawable bg_day_pill
 drawable bg_event_card
 drawable bg_event_side_bar
+drawable ic_dark_image_state_empty
 drawable ic_image_state_empty
 drawable ic_launcher_background
 drawable ic_launcher_foreground
