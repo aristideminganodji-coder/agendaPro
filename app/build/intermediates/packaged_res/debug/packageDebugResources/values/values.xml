@@ -49,13 +49,13 @@
     <string name="cd_calendar">Calendrier</string>
     <string name="cd_more">Plus d\'options</string>
     <string name="cd_search">Rechercher</string>
-    <string name="default_add_event_text">Appuyez sur + pour ajouter votre première tâche.</string>
+    <string name="default_add_event_text">Appuyez sur + pour ajouter votre première événement.</string>
     <string name="default_empty_text">Aucun événement prévu.</string>
     <string name="default_subtitle">09:00 ･ Salle B</string>
     <string name="default_title">Reunion en equipe</string>
     <string name="delete_dialog_irreversible">Cette action est irreversible</string>
     <string name="delete_dialog_title">Supprimer cet evenement ?</string>
-    <string name="empty_events_subtitle">Appuyer le bouton + pour ajouter votre premiere tache.</string>
+    <string name="empty_events_subtitle">Appuyer le bouton + pour ajouter votre premiere événement.</string>
     <string name="empty_events_title">Aucun evenement prevu.</string>
     <string name="error_title_required">Le titre est obligatoire</string>
     <string name="menu_about">À propos</string>

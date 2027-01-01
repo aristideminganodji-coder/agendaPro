@@ -1,18 +1,50 @@
 [
     {
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/activity_main.xml",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/item_week_day.xml",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/item_week_day.xml"
+    },
+    {
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/item_calendar_day.xml",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/item_calendar_day.xml"
+    },
+    {
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/item_event.xml",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/item_event.xml"
+    },
+    {
         "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/fragment_event_list.xml",
         "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/fragment_event_list.xml"
     },
     {
-        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/activity_main.xml",
-        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/activity_main.xml"
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/dialog_pick_time.xml",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/dialog_pick_time.xml"
+    },
+    {
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/activity_search.xml",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/activity_search.xml"
+    },
+    {
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/activity_event_detail.xml",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/activity_event_detail.xml"
+    },
+    {
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/dialog_input.xml",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/dialog_input.xml"
+    },
+    {
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/bottom_sheet_event.xml",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/bottom_sheet_event.xml"
     },
     {
         "merged": "com.example.agendapro.app-mergeDebugResources-44:/layout/fragment_event_list.xml",
         "source": "com.example.agendapro.app-main-47:/layout/fragment_event_list.xml"
     },
     {
-        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/item_event.xml",
-        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/item_event.xml"
+        "merged": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-mergeDebugResources-44:/layout/view_month_calendar.xml",
+        "source": "/home/minganodjibertrand/.gradle/daemon/9.6.0/com.example.agendapro.app-main-47:/layout/view_month_calendar.xml"
     }
 ]

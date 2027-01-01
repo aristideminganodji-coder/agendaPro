@@ -13,55 +13,65 @@ import com.example.agendapro.R;
 import com.example.agendapro.ui.list.EventListFragment;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 
+import android.content.Intent;
+import com.example.agendapro.ui.search.SearchActivity;
+
 
 public class MainActivity extends AppCompatActivity {
-   @Override
-    public void onCreate(Bundle saveInstanceState) {
-       super.onCreate(saveInstanceState);
-       setContentView(R.layout.activity_main);
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
 
-       ImageButton buttonSearch = findViewById(R.id.buttonSearch);
-       ImageButton buttonCalendar = findViewById(R.id.buttonCalendar);
-       ImageButton buttonMore = findViewById(R.id.buttonMore);
+        ImageButton buttonSearch = findViewById(R.id.buttonSearch);
+        ImageButton buttonCalendar = findViewById(R.id.buttonCalendar);
+        ImageButton buttonMore = findViewById(R.id.buttonMore);
 
-       if (saveInstanceState == null) {
-           loadFragment(new EventListFragment());
-       }
+        if (savedInstanceState == null) {
+            loadFragment(new EventListFragment());
+        }
 
-       buttonSearch.setOnClickListener(v ->
-               Toast.makeText(this, "Recherche (à venir)",Toast.LENGTH_SHORT).show());
+        // Recherche (on branchera plus tard)
+        buttonSearch.setOnClickListener(v ->
+                startActivity(new Intent(this, SearchActivity.class)));
 
-       buttonCalendar.setOnClickListener(v ->
-               Toast.makeText(this, "Calendrier (à venir)",Toast.LENGTH_SHORT).show());
+        // Déplier / replier le calendrier mensuel
+        buttonCalendar.setOnClickListener(v -> {
+            Fragment current = getSupportFragmentManager().findFragmentById(R.id.fragmentContainer);
+            if (current instanceof EventListFragment) {
+                ((EventListFragment) current).toggleCalendar();
+            }
+        });
 
-       buttonMore.setOnClickListener(this::showMoreMenu);
-   }
+        // Menu ⋮ -> À propos
+        buttonMore.setOnClickListener(this::showMoreMenu);
+    }
 
-   private void showMoreMenu(View anchor) {
-       PopupMenu popup = new PopupMenu(this, anchor);
-       popup.getMenu().add("À propos");
-       popup.setOnMenuItemClickListener(item ->{
-           if ("À propos".equals(item.getTitle().toString())) {
+    private void showMoreMenu(View anchor) {
+        PopupMenu popup = new PopupMenu(this, anchor);
+        popup.getMenu().add("À propos");
+        popup.setOnMenuItemClickListener(item -> {
+            if ("À propos".equals(item.getTitle().toString())) {
                 showAboutDialog();
                 return true;
-           }
-           return false;
-       });
-       popup.show();
-   }
+            }
+            return false;
+        });
+        popup.show();
+    }
 
-   private void showAboutDialog() {
-       new MaterialAlertDialogBuilder(this)
-               .setTitle("AgendaPro")
-               .setMessage("Application de gestion d'événements et d'agenda personnel.")
-               .setPositiveButton("Fermer", null)
-               .show();
-   }
+    private void showAboutDialog() {
+        new MaterialAlertDialogBuilder(this)
+                .setTitle("AgendaPro")
+                .setMessage("Application de gestion d'événements et d'agenda personnel.")
+                .setPositiveButton("Fermer", null)
+                .show();
+    }
 
-   private void loadFragment(Fragment fragment) {
-       getSupportFragmentManager()
-               .beginTransaction()
-               .replace(R.id.fragmentContainer, fragment)
-               .commit();
-   }
+    private void loadFragment(Fragment fragment) {
+        getSupportFragmentManager()
+                .beginTransaction()
+                .replace(R.id.fragmentContainer, fragment)
+                .commit();
+    }
 }

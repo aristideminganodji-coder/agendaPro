@@ -37,6 +37,12 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name="com.example.agendapro.ui.search.SearchActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.agendapro.ui.detail.EventDetailActivity"
+            android:exported="false" />
 
         <provider
             android:name="androidx.startup.InitializationProvider"

@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:2:1-26:12
-INJECTED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:2:1-26:12
-INJECTED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:2:1-26:12
-INJECTED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:2:1-26:12
+ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:2:1-32:12
+INJECTED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:2:1-32:12
+INJECTED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:2:1-32:12
+INJECTED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:2:1-32:12
 MERGED from [androidx.databinding:viewbinding:9.5.3] /home/minganodjibertrand/.gradle/caches/9.6.0/transforms/81073c705f0bbf4b6ae511e0e58afb6a/transformed/viewbinding-9.5.3/AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.14.0] /home/minganodjibertrand/.gradle/caches/9.6.0/transforms/b9879ce324f8010f5d7fae26dcb66cba/transformed/material-1.14.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] /home/minganodjibertrand/.gradle/caches/9.6.0/transforms/dfa3e5b0a579a83c4ab983f8841e859c/transformed/constraintlayout-2.2.2/AndroidManifest.xml:2:1-9:12
@@ -67,8 +67,8 @@ MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] /home/mi
 	xmlns:android
 		ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:2:11-69
 application
-ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:5:5-24:19
-INJECTED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:5:5-24:19
+ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:5:5-30:19
+INJECTED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:5:5-30:19
 MERGED from [com.google.android.material:material:1.14.0] /home/minganodjibertrand/.gradle/caches/9.6.0/transforms/b9879ce324f8010f5d7fae26dcb66cba/transformed/material-1.14.0/AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.14.0] /home/minganodjibertrand/.gradle/caches/9.6.0/transforms/b9879ce324f8010f5d7fae26dcb66cba/transformed/material-1.14.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] /home/minganodjibertrand/.gradle/caches/9.6.0/transforms/dfa3e5b0a579a83c4ab983f8841e859c/transformed/constraintlayout-2.2.2/AndroidManifest.xml:7:5-20
@@ -125,6 +125,18 @@ category#android.intent.category.LAUNCHER
 ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:21:17-77
 	android:name
 		ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:21:27-74
+activity#com.example.agendapro.ui.search.SearchActivity
+ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:24:9-26:40
+	android:exported
+		ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:26:13-37
+	android:name
+		ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:25:13-53
+activity#com.example.agendapro.ui.detail.EventDetailActivity
+ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:27:9-29:40
+	android:exported
+		ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:29:13-37
+	android:name
+		ADDED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml:28:13-58
 uses-sdk
 INJECTED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /home/minganodjibertrand/AndroidStudioProjects/AgendaPro/app/src/main/AndroidManifest.xml

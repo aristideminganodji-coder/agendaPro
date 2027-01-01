@@ -29,6 +29,9 @@ public final class FragmentEventListBinding implements ViewBinding {
   public final FloatingActionButton fabAdd;
 
   @NonNull
+  public final ViewMonthCalendarBinding monthCalendar;
+
+  @NonNull
   public final RecyclerView recyclerEvents;
 
   @NonNull
@@ -40,17 +43,23 @@ public final class FragmentEventListBinding implements ViewBinding {
   @NonNull
   public final TextView tvTodayTitle;
 
+  @NonNull
+  public final LinearLayout weekStrip;
+
   private FragmentEventListBinding(@NonNull FrameLayout rootView, @NonNull LinearLayout emptyState,
-      @NonNull FloatingActionButton fabAdd, @NonNull RecyclerView recyclerEvents,
-      @NonNull TextView tvEventCount, @NonNull TextView tvMonthYear,
-      @NonNull TextView tvTodayTitle) {
+      @NonNull FloatingActionButton fabAdd, @NonNull ViewMonthCalendarBinding monthCalendar,
+      @NonNull RecyclerView recyclerEvents, @NonNull TextView tvEventCount,
+      @NonNull TextView tvMonthYear, @NonNull TextView tvTodayTitle,
+      @NonNull LinearLayout weekStrip) {
     this.rootView = rootView;
     this.emptyState = emptyState;
     this.fabAdd = fabAdd;
+    this.monthCalendar = monthCalendar;
     this.recyclerEvents = recyclerEvents;
     this.tvEventCount = tvEventCount;
     this.tvMonthYear = tvMonthYear;
     this.tvTodayTitle = tvTodayTitle;
+    this.weekStrip = weekStrip;
   }
 
   @Override
@@ -92,6 +101,13 @@ public final class FragmentEventListBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.monthCalendar;
+      View monthCalendar = ViewBindings.findChildViewById(rootView, id);
+      if (monthCalendar == null) {
+        break missingId;
+      }
+      ViewMonthCalendarBinding binding_monthCalendar = ViewMonthCalendarBinding.bind(monthCalendar);
+
       id = R.id.recyclerEvents;
       RecyclerView recyclerEvents = ViewBindings.findChildViewById(rootView, id);
       if (recyclerEvents == null) {
@@ -116,8 +132,15 @@ public final class FragmentEventListBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.weekStrip;
+      LinearLayout weekStrip = ViewBindings.findChildViewById(rootView, id);
+      if (weekStrip == null) {
+        break missingId;
+      }
+
       return new FragmentEventListBinding((FrameLayout) rootView, emptyState, fabAdd,
-          recyclerEvents, tvEventCount, tvMonthYear, tvTodayTitle);
+          binding_monthCalendar, recyclerEvents, tvEventCount, tvMonthYear, tvTodayTitle,
+          weekStrip);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));
